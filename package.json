@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "javascript-obfuscator": "^5.11.0",
+    "jsdom": "^31.0.1"
+  }
+}
